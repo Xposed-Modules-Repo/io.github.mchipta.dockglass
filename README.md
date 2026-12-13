@@ -1,7 +1,5 @@
 # HyperOS Dock Glass
 
-**Tested on / Проверялось на:** Redmi Note 14 Pro 4G, HyperOS Global `OS4.0.2.0.XOFMIXM`; MiuiHome `RELEASE-7.50.06.2593-09011655`.
-
 [![Telegram channel — HyperOS Lab](https://img.shields.io/badge/Telegram-Channel-229ED9?style=flat-square&logo=telegram&logoColor=white)](https://t.me/hyperoslab_mods) [![Telegram chat — HyperOS Lab Chat](https://img.shields.io/badge/Telegram-Chat-167DB0?style=flat-square&logo=telegram&logoColor=white)](https://t.me/hyperoslab_chat)
 
 A glass background for the Home Screen dock.
@@ -22,3 +20,5 @@ A glass background for the Home Screen dock.
 [Проект, скриншоты и совместимость](https://github.com/mchipta/HyperOS-Dock-Glass) · Разработчик адаптации: mchipta
 
 </details>
+
+**Tested on / Проверялось на:** Redmi Note 14 Pro 4G, HyperOS Global `OS4.0.2.0.XOFMIXM`; MiuiHome `RELEASE-7.50.06.2593-09011655`.
